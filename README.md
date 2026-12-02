@@ -95,21 +95,6 @@ I care about things working right, so testing and attention to detail are baked 
 
 ---
 
-### 🏆 Project Highlight
-
-> A quick look at one project: **Foodmandu.com**, tested and analyzed end-to-end.
-
-<div align="center">
-
-| Metric | Result |
-|---|---|
-| 🧩 Modules Covered | 12 (Search, Auth, Cart, Checkout, Accessibility, Security...) |
-| ✅ Test Cases Executed | 92 |
-| 🎯 Pass Rate | **97.8%** |
-| 🐛 Defects Found | 2 (with full repro steps, severity & priority) |
-
-</div>
-
 ### 📈 GitHub Stats
 
 
